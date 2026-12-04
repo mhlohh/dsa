@@ -1,6 +1,5 @@
 ## DSA
-### This repo is all the dsa challenges and structures that im build
-### as part of the college and improving myself
+### This repo is all the dsa challenges and structures that im build as part of the college and improving myself
 ### If there is any issues fix it and please give me a PR
 ### PR guid-lines
 ### 1. Good and decreptive comment what you do
